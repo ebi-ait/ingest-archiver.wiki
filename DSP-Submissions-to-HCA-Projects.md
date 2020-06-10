@@ -1,7 +1,5 @@
 # hca-ingest-dev@ebi.ac.uk / subs.team-2
-1. [Complete a0b21625](https://submission.ebi.ac.uk/api/submissions/a0b21625-e268-47d1-927a-66f2fe2257a9): No HCA Project
 1. [Complete 79e536a6](https://submission.ebi.ac.uk/api/submissions/79e536a6-72bc-4d54-b2be-a4e6a30966f2): [TissueStability c4077b3c](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=c4077b3c-5c98-4d26-a614-246d12c2e5d7)
-
 1. [Complete 38699e02](https://submission.ebi.ac.uk/api/submissions/38699e02-aee1-4735-8d61-0292ab690a96): [scFetalPaedIBDGut 0b2cbf1a](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=0b2cbf1a-3f40-4e01-a99d-901fa6091ee5)
 1. [Complete  2203bdd5](https://submission.ebi.ac.uk/api/submissions/2203bdd5-1a33-4f95-ad5d-93c8a510e8e3): [HumanHematopoieticProfiling 091cf39b](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=091cf39b-01bc-42e5-9437-f419a66c8a45)
 1. [Complete 29296a08](https://submission.ebi.ac.uk/api/submissions/29296a08-cc84-46e0-86e6-1f219134b01e): [KidneySingleCellAtlas abe1a013](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=abe1a013-af7a-45ed-8c26-f3793c24a1f4)
@@ -12,9 +10,15 @@
 1. [Complete EmbryonicHindlimb](https://submission.ebi.ac.uk/api/submissions/5daa94c0-c642-401e-8fcd-c4b83543df0f): Project without hca uuid: S-SUBS5 EmbryonicHindlimb
 1. [Complete a86fe4ef](https://submission.ebi.ac.uk/api/submissions/a86fe4ef-f9b0-48ec-8ea0-74256c2fefdf): [Tissue stability 5dfe932f](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=5dfe932f-159d-4cab-8039-d32f22ffbbc2)
 1. [Complete 34520461](https://submission.ebi.ac.uk/api/submissions/34520461-4adb-4248-8c57-d3dd9f6bfa91): [HPSI human cerebral organoids d96c2451](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=d96c2451-6e22-441f-a3e6-70fd0878bb1b)
+
+## Inprogress Submissions
 1. [Submitted?! 2d1f23ff](https://submission.ebi.ac.uk/api/submissions/2d1f23ff-0787-4322-b40e-a16b6391b566): [HPSI human cerebral organoids d96c2451](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=d96c2451-6e22-441f-a3e6-70fd0878bb1b)
 
+## Failed Submissions
+1. ~~[Failed Tissue_sensitivity_update](https://submission.ebi.ac.uk/api/submissions/a0b21625-e268-47d1-927a-66f2fe2257a9): No HCA Project~~
 1. ~~[Failed Ben_kidney_project_update](https://submission.ebi.ac.uk/api/submissions/18a616e3-c034-4771-8dbc-755c095f5511): [KidneySingleCellAtlas abe1a013](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=abe1a013-af7a-45ed-8c26-f3793c24a1f4)~~
+
+## Draft Submissions
 1. ~~[Draft f2b03935](https://submission.ebi.ac.uk/api/submissions/f2b03935-4b09-4f5c-83d0-5a9f4c8b3bfe): [1M Immune Cells cc95ff89](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=cc95ff89-2e68-4a08-a234-480eca21ce79)~~
 1. ~~[Draft c373e2c5](https://submission.ebi.ac.uk/api/submissions/c373e2c5-9c21-4ec0-9c47-d7b5c9be4886): [scFetalPaedIBDGut 0b2cbf1a](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=0b2cbf1a-3f40-4e01-a99d-901fa6091ee5)~~
 1. ~~[Draft 0cb0dc5e](https://submission.ebi.ac.uk/api/submissions/0cb0dc5e-0282-4793-9b18-6388cc412902): [1M Immune Cells 179bf9e6](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=179bf9e6-5b33-4c5b-ae26-96c7270976b8)~~
