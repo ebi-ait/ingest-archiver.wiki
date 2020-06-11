@@ -1,15 +1,26 @@
-# hca-ingest-dev@ebi.ac.uk / subs.team-2
-1. [Complete 79e536a6](https://submission.ebi.ac.uk/api/submissions/79e536a6-72bc-4d54-b2be-a4e6a30966f2): [TissueStability c4077b3c](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=c4077b3c-5c98-4d26-a614-246d12c2e5d7)
-1. [Complete 38699e02](https://submission.ebi.ac.uk/api/submissions/38699e02-aee1-4735-8d61-0292ab690a96): [scFetalPaedIBDGut 0b2cbf1a](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=0b2cbf1a-3f40-4e01-a99d-901fa6091ee5)
-1. [Complete  2203bdd5](https://submission.ebi.ac.uk/api/submissions/2203bdd5-1a33-4f95-ad5d-93c8a510e8e3): [HumanHematopoieticProfiling 091cf39b](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=091cf39b-01bc-42e5-9437-f419a66c8a45)
-1. [Complete 29296a08](https://submission.ebi.ac.uk/api/submissions/29296a08-cc84-46e0-86e6-1f219134b01e): [KidneySingleCellAtlas abe1a013](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=abe1a013-af7a-45ed-8c26-f3793c24a1f4)
-1. [Completed metadata_update_2_84aa2892-7297-4b30-9ac0-88037da5adbf](https://submission.ebi.ac.uk/api/submissions/2eaa489d-a865-4221-9b76-b4c841fabb66): [Reprogrammed_Dendritic_Cells 116965f3](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=116965f3-f094-4769-9d28-ae675c1b569c)
-1. [Complete metadata_update_84aa2892-7297-4b30-9ac0-88037da5adbf](https://submission.ebi.ac.uk/api/submissions/b2b27df6-924e-44d3-abcf-73239443c0cc): No HCA Project
-1. [Complete 84aa2892](https://submission.ebi.ac.uk/api/submissions/84aa2892-7297-4b30-9ac0-88037da5adbf): [Reprogrammed_Dendritic_Cells 116965f3](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=116965f3-f094-4769-9d28-ae675c1b569c)
-1. [Complete EmbryonicHindlimb_update_1](https://submission.ebi.ac.uk/api/submissions/796306f2-e411-47bc-87fd-22999e55a7ef): EmbryonicHindlimb
-1. [Complete EmbryonicHindlimb](https://submission.ebi.ac.uk/api/submissions/5daa94c0-c642-401e-8fcd-c4b83543df0f): Project without hca uuid: S-SUBS5 EmbryonicHindlimb
-1. [Complete a86fe4ef](https://submission.ebi.ac.uk/api/submissions/a86fe4ef-f9b0-48ec-8ea0-74256c2fefdf): [Tissue stability 5dfe932f](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=5dfe932f-159d-4cab-8039-d32f22ffbbc2)
-1. [Complete 34520461](https://submission.ebi.ac.uk/api/submissions/34520461-4adb-4248-8c57-d3dd9f6bfa91): [HPSI human cerebral organoids d96c2451](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=d96c2451-6e22-441f-a3e6-70fd0878bb1b)
+
+# Submissions under HCA's DSP User
+hca-ingest-dev@ebi.ac.uk / subs.team-2
+## HCA Project to Completed DSP Submissions
+1. [Reprogrammed_Dendritic_Cells 116965f3](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=116965f3-f094-4769-9d28-ae675c1b569c):
+  - [Complete 84aa2892](https://submission.ebi.ac.uk/api/submissions/84aa2892-7297-4b30-9ac0-88037da5adbf)
+  - [Complete metadata_update_84aa2892-7297-4b30-9ac0-88037da5adbf](https://submission.ebi.ac.uk/api/submissions/b2b27df6-924e-44d3-abcf-73239443c0cc)
+  - [Completed metadata_update_2_84aa2892-7297-4b30-9ac0-88037da5adbf](https://submission.ebi.ac.uk/api/submissions/2eaa489d-a865-4221-9b76-b4c841fabb66)
+1. [HPSI human cerebral organoids d96c2451](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=d96c2451-6e22-441f-a3e6-70fd0878bb1b)
+  - [Complete 34520461](https://submission.ebi.ac.uk/api/submissions/34520461-4adb-4248-8c57-d3dd9f6bfa91)
+1. [Tissue stability 5dfe932f](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=5dfe932f-159d-4cab-8039-d32f22ffbbc2)
+  - [Complete a86fe4ef](https://submission.ebi.ac.uk/api/submissions/a86fe4ef-f9b0-48ec-8ea0-74256c2fefdf)
+1. [Tissue stability c4077b3c](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=c4077b3c-5c98-4d26-a614-246d12c2e5d7)
+  - [Complete 79e536a6](https://submission.ebi.ac.uk/api/submissions/79e536a6-72bc-4d54-b2be-a4e6a30966f2)
+1. [KidneySingleCellAtlas abe1a013](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=abe1a013-af7a-45ed-8c26-f3793c24a1f4)
+  -  [Complete 29296a08](https://submission.ebi.ac.uk/api/submissions/29296a08-cc84-46e0-86e6-1f219134b01e)
+1. [HumanHematopoieticProfiling 091cf39b](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=091cf39b-01bc-42e5-9437-f419a66c8a45)
+  - [Complete  2203bdd5](https://submission.ebi.ac.uk/api/submissions/2203bdd5-1a33-4f95-ad5d-93c8a510e8e3)
+1. [scFetalPaedIBDGut 0b2cbf1a](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=0b2cbf1a-3f40-4e01-a99d-901fa6091ee5)
+  - [Complete 38699e02](https://submission.ebi.ac.uk/api/submissions/38699e02-aee1-4735-8d61-0292ab690a96):  
+1. Project without hca uuid: S-SUBS5 EmbryonicHindlimb
+  - [Complete EmbryonicHindlimb](https://submission.ebi.ac.uk/api/submissions/5daa94c0-c642-401e-8fcd-c4b83543df0f)
+  - [Complete EmbryonicHindlimb_update_1](https://submission.ebi.ac.uk/api/submissions/796306f2-e411-47bc-87fd-22999e55a7ef)
 
 ## In-Progress Submissions
 1. [Submitted 2d1f23ff](https://submission.ebi.ac.uk/api/submissions/2d1f23ff-0787-4322-b40e-a16b6391b566): [HPSI human cerebral organoids d96c2451](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=d96c2451-6e22-441f-a3e6-70fd0878bb1b)
