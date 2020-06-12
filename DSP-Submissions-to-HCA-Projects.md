@@ -17,9 +17,6 @@ hca-ingest-dev@ebi.ac.uk / subs.team-2
     - [Complete 2203bdd5](https://submission.ebi.ac.uk/api/submissions/2203bdd5-1a33-4f95-ad5d-93c8a510e8e3)
 1. [scFetalPaedIBDGut 0b2cbf1a](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=0b2cbf1a-3f40-4e01-a99d-901fa6091ee5)
     - [Complete 38699e02](https://submission.ebi.ac.uk/api/submissions/38699e02-aee1-4735-8d61-0292ab690a96)
-1. Project without hca uuid: S-SUBS5 EmbryonicHindlimb
-    - [Complete EmbryonicHindlimb](https://submission.ebi.ac.uk/api/submissions/5daa94c0-c642-401e-8fcd-c4b83543df0f)
-    - [Complete EmbryonicHindlimb_update_1](https://submission.ebi.ac.uk/api/submissions/796306f2-e411-47bc-87fd-22999e55a7ef)
 
 ## In-Progress Submissions
 1. [Submitted 2d1f23ff](https://submission.ebi.ac.uk/api/submissions/2d1f23ff-0787-4322-b40e-a16b6391b566): [HPSI human cerebral organoids d96c2451](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=d96c2451-6e22-441f-a3e6-70fd0878bb1b)
@@ -27,7 +24,13 @@ hca-ingest-dev@ebi.ac.uk / subs.team-2
 ## Failed Submissions
 1. [Failed Tissue_sensitivity_update](https://submission.ebi.ac.uk/api/submissions/a0b21625-e268-47d1-927a-66f2fe2257a9): No HCA Project
 1. [Failed Ben_kidney_project_update](https://submission.ebi.ac.uk/api/submissions/18a616e3-c034-4771-8dbc-755c095f5511): [KidneySingleCellAtlas abe1a013](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=abe1a013-af7a-45ed-8c26-f3793c24a1f4)
-# Enrique's DSP User
+
+## DSP Projects without HCA Project
+1. S-SUBS5 EmbryonicHindlimb
+    - [Complete EmbryonicHindlimb](https://submission.ebi.ac.uk/api/submissions/5daa94c0-c642-401e-8fcd-c4b83543df0f)
+    - [Complete EmbryonicHindlimb_update_1](https://submission.ebi.ac.uk/api/submissions/796306f2-e411-47bc-87fd-22999e55a7ef)
+
+# DSP Projects submitted by Enrique's User
 1. [AdultHemOrgans 3f59ea2e](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=3f59ea2e-0d30-46cb-bbc0-9223a778e732) or [AdultHemOrgans 291ea7ff](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=291ea7ff-5ae3-4785-b5b2-155e388fdc79)?
     - [16e5a58f-8f57-48cb-abab-72d410981b59](https://submission.ebi.ac.uk/api/submissions/16e5a58f-8f57-48cb-abab-72d410981b59)
     - [655fcbfd-f290-48c3-b959-2a662cd5d2ae](https://submission.ebi.ac.uk/api/submissions/655fcbfd-f290-48c3-b959-2a662cd5d2ae)
