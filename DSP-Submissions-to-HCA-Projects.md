@@ -27,18 +27,6 @@ hca-ingest-dev@ebi.ac.uk / subs.team-2
 ## Failed Submissions
 1. [Failed Tissue_sensitivity_update](https://submission.ebi.ac.uk/api/submissions/a0b21625-e268-47d1-927a-66f2fe2257a9): No HCA Project
 1. [Failed Ben_kidney_project_update](https://submission.ebi.ac.uk/api/submissions/18a616e3-c034-4771-8dbc-755c095f5511): [KidneySingleCellAtlas abe1a013](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=abe1a013-af7a-45ed-8c26-f3793c24a1f4)
-
-## Draft Submissions
-1. [Draft sensitivity_layout_update](https://submission.ebi.ac.uk/api/submissions/0f1ef602-da69-495f-a16a-36295bdd3da5): Which HCA?
-1. [Draft Tissue_sensitivity_library_layout](https://submission.ebi.ac.uk/api/submissions/fb30d58d-4fb7-4190-b473-332def8d07d6): Which HCA?
-1. [Draft meyer_library_layout_correction](https://submission.ebi.ac.uk/api/submissions/ef895f33-8161-4d1a-bdbd-47f3c95a085d): Which HCA?
-1. [Draft f2b03935](https://submission.ebi.ac.uk/api/submissions/f2b03935-4b09-4f5c-83d0-5a9f4c8b3bfe): [1M Immune Cells cc95ff89](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=cc95ff89-2e68-4a08-a234-480eca21ce79)
-1. [Draft c373e2c5](https://submission.ebi.ac.uk/api/submissions/c373e2c5-9c21-4ec0-9c47-d7b5c9be4886): [scFetalPaedIBDGut 0b2cbf1a](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=0b2cbf1a-3f40-4e01-a99d-901fa6091ee5)
-1. [Draft 0cb0dc5e](https://submission.ebi.ac.uk/api/submissions/0cb0dc5e-0282-4793-9b18-6388cc412902): [1M Immune Cells 179bf9e6](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=179bf9e6-5b33-4c5b-ae26-96c7270976b8)
-1. [Draft d42d845a](https://submission.ebi.ac.uk/api/submissions/d42d845a-b755-4a43-82e3-ecc0d22dc9c7): [Tissue stability 5dfe932f](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=5dfe932f-159d-4cab-8039-d32f22ffbbc2)
-1. [Draft 8ca6c265](https://submission.ebi.ac.uk/api/submissions/8ca6c265-260d-4e7c-ab7d-021ab9571558): [Human Hematopoietic Profiling 29f53b7e](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=29f53b7e-071b-44b5-998a-0ae70d0229a4)
-1. [Draft df055020](https://submission.ebi.ac.uk/api/submissions/df055020-f755-4f02-81cd-ebb3cd831a0f): [HPSI human cerebral organoids 2a0faf83](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=2a0faf83-e342-4b1c-bb9b-cf1d1147f3bb)
-
 # Enrique's DSP User
 1. [AdultHemOrgans 3f59ea2e](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=3f59ea2e-0d30-46cb-bbc0-9223a778e732) or [AdultHemOrgans 291ea7ff](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=291ea7ff-5ae3-4785-b5b2-155e388fdc79)?
     - [16e5a58f-8f57-48cb-abab-72d410981b59](https://submission.ebi.ac.uk/api/submissions/16e5a58f-8f57-48cb-abab-72d410981b59)
