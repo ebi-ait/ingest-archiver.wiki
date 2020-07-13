@@ -13,6 +13,7 @@ hca-ingest-dev@ebi.ac.uk / subs.team-2
     - [Complete 79e536a6](https://submission.ebi.ac.uk/api/submissions/79e536a6-72bc-4d54-b2be-a4e6a30966f2)
 1. [KidneySingleCellAtlas abe1a013](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=abe1a013-af7a-45ed-8c26-f3793c24a1f4)
     - [Complete 29296a08](https://submission.ebi.ac.uk/api/submissions/29296a08-cc84-46e0-86e6-1f219134b01e)
+    - [In progress sequencingRuns](https://submission.ebi.ac.uk/api/submissions/b794dcdc-2df5-4f3a-962e-d6edc6ffa651)
 1. [HumanHematopoieticProfiling 091cf39b](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=091cf39b-01bc-42e5-9437-f419a66c8a45)
     - [Complete 2203bdd5](https://submission.ebi.ac.uk/api/submissions/2203bdd5-1a33-4f95-ad5d-93c8a510e8e3)
 1. [scFetalPaedIBDGut 0b2cbf1a](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=0b2cbf1a-3f40-4e01-a99d-901fa6091ee5)
