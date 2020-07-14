@@ -21,6 +21,7 @@ hca-ingest-dev@ebi.ac.uk / subs.team-2
 1. [S-SUBS5 EmbryonicHindlimb](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=b176d756-62d8-4933-83a4-8b026380262f)
     - [Complete EmbryonicHindlimb](https://submission.ebi.ac.uk/api/submissions/5daa94c0-c642-401e-8fcd-c4b83543df0f)
     - [Complete EmbryonicHindlimb_update_1](https://submission.ebi.ac.uk/api/submissions/796306f2-e411-47bc-87fd-22999e55a7ef)
+    - [Complete Embryonic_hindlimb_project_HumanCellAtlas](https://submission.ebi.ac.uk/api/submissions/75356816-cc41-45f8-9980-15b733f505c1)
 
 
 ## In-Progress Submissions
@@ -39,3 +40,4 @@ hca-ingest-dev@ebi.ac.uk / subs.team-2
 1. [AdultHemOrgans 3f59ea2e](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=3f59ea2e-0d30-46cb-bbc0-9223a778e732) or [AdultHemOrgans 291ea7ff](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=291ea7ff-5ae3-4785-b5b2-155e388fdc79)?
     - [16e5a58f-8f57-48cb-abab-72d410981b59](https://submission.ebi.ac.uk/api/submissions/16e5a58f-8f57-48cb-abab-72d410981b59)
     - [655fcbfd-f290-48c3-b959-2a662cd5d2ae](https://submission.ebi.ac.uk/api/submissions/655fcbfd-f290-48c3-b959-2a662cd5d2ae)
+    - [Laurenti_samples_project_HumanCellAtlas](https://submission.ebi.ac.uk/api/submissions/86ad8b71-19f1-4385-9c23-6e8fb5250f74)
