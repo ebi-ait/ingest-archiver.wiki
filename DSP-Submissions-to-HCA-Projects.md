@@ -22,12 +22,12 @@ hca-ingest-dev@ebi.ac.uk / subs.team-2
     - [Complete EmbryonicHindlimb](https://submission.ebi.ac.uk/api/submissions/5daa94c0-c642-401e-8fcd-c4b83543df0f)
     - [Complete EmbryonicHindlimb_update_1](https://submission.ebi.ac.uk/api/submissions/796306f2-e411-47bc-87fd-22999e55a7ef)
     - [Complete Embryonic_hindlimb_project_HumanCellAtlas](https://submission.ebi.ac.uk/api/submissions/75356816-cc41-45f8-9980-15b733f505c1)
+1. [1M immune census](https://ui.ingest.archive.data.humancellatlas.org/submissions/detail?uuid=85e72912-9f91-4489-8169-3b43cc65a16a&project=cc95ff89-2e68-4a08-a234-480eca21ce79)
+    - [DSP submission](https://submission.ebi.ac.uk/api/submissions/8f42a7b1-1e5d-469f-b1d6-7f23b5fa58c6)
 
 
 ## In-Progress Submissions
 1. [Submitted 2d1f23ff](https://submission.ebi.ac.uk/api/submissions/2d1f23ff-0787-4322-b40e-a16b6391b566): [HPSI human cerebral organoids d96c2451](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=d96c2451-6e22-441f-a3e6-70fd0878bb1b)
-1. [1M immune census](https://ui.ingest.archive.data.humancellatlas.org/submissions/detail?uuid=85e72912-9f91-4489-8169-3b43cc65a16a&project=cc95ff89-2e68-4a08-a234-480eca21ce79)
-    - [DSP submission](https://submission.ebi.ac.uk/api/submissions/8f42a7b1-1e5d-469f-b1d6-7f23b5fa58c6)
 1. [Macosko_locus_coeruleus_substantia_nigra](https://ui.ingest.archive.data.humancellatlas.org/projects/detail?uuid=8a67ddef-4990-4403-89e4-c650ae0964f8)
     - [DSP submission](https://submission.ebi.ac.uk/api/submissions/bfee68f6-5f3a-46d7-ac40-a0bd6c1a3640)
 
